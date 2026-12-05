@@ -1,7 +1,7 @@
 from django.contrib.auth.models import User
 from .models import UserProfile, Review, University
 from django import forms
-from django_registration.forms import RegistrationForm
+from registration.forms import RegistrationForm
 
 class UserForm(forms.ModelForm):
     password = forms.CharField(widget=forms.PasswordInput())
