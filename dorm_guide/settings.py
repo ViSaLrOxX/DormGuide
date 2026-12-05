@@ -5,7 +5,6 @@ from pathlib import Path
 import ctypes
 import django.contrib.gis.gdal
 
-print("DEBUG:", DEBUG)
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 TEMPLATE_DIR = BASE_DIR / 'templates'
@@ -22,6 +21,8 @@ except Exception:
 SECRET_KEY = '7sww&gvkvd)ykx&kw3+u326n^s2jt#uz0f6bj1ttel$&p$ps*('
 DEBUG = os.getenv('DJANGO_DEBUG', 'True') == 'True'
 ENV = os.getenv('DJANGO_ENV', 'production')
+
+print("DEBUG:", DEBUG)
 
 ALLOWED_HOSTS = [
     'localhost',
@@ -113,4 +114,3 @@ REGISTRATION_AUTO_LOGIN = True
 
 MEDIA_ROOT = MEDIA_DIR
 MEDIA_URL = '/media/'
-
